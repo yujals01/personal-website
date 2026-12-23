@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ujjwal Samal | IT Support & Technology Professional</title>
+<meta name="description" content="Ujjwal Samal – IT support and technology professional based in Inverell, NSW. Service desk, Microsoft 365, Active Directory, MDM, networking and web development.">
+<style>
+:root{--bg:#0b1020;--bg2:#121a33;--card:#151f3d;--text:#e8ecf8;--muted:#9aa6c7;--acc:#4f8cff;--acc2:#22d3ee;--line:#26335c;--shadow:0 10px 30px rgba(0,0,0,.35)}
+[data-theme=light]{--bg:#f5f7fc;--bg2:#e9eef9;--card:#fff;--text:#16203a;--muted:#55617e;--acc:#2f6bf0;--acc2:#0891b2;--line:#d6deef;--shadow:0 10px 30px rgba(30,50,100,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);transition:background .3s,color .3s;overflow-x:hidden}
+a{color:var(--acc)}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+/* nav */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;font-size:20px;text-decoration:none;color:var(--text)}.logo span{color:var(--acc)}
+.links{display:flex;gap:4px;align-items:center}
+.links a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600;font-size:15px}
+.links a:hover,.links a.active{color:var(--text);background:var(--bg2)}
+.iconbtn{background:var(--bg2);border:1px solid var(--line);color:var(--text);width:40px;height:40px;border-radius:10px;cursor:pointer;font-size:18px}
+#menuBtn{display:none}
+/* hero */
+.hero{padding:90px 0 70px;position:relative;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:-100px 0 auto 50%;width:600px;height:600px;background:radial-gradient(circle,color-mix(in srgb,var(--acc) 30%,transparent),transparent 65%);z-index:-1;transform:translateX(-10%)}
+.hero-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;background:var(--bg2);font-size:14px;color:var(--muted)}
+.dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.08;margin:18px 0 10px}
+.grad{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.typed{font-size:clamp(18px,2.6vw,24px);color:var(--muted);min-height:1.6em}
+.typed b{color:var(--text)}.cursor{display:inline-block;width:2px;height:1.1em;background:var(--acc);vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{color:var(--muted);max-width:560px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:700;text-decoration:none;border:1px solid transparent;cursor:pointer;font-size:15px}
+.btn.primary{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff}
+.btn.ghost{border-color:var(--line);color:var(--text);background:var(--bg2)}
+.btn:hover{transform:translateY(-2px)}.btn{transition:transform .2s}
+.profile-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow);text-align:center}
+.avatar{width:120px;height:120px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;font-size:42px;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.stat{background:var(--bg2);border-radius:12px;padding:12px 6px}.stat b{display:block;font-size:24px;color:var(--acc)}.stat small{color:var(--muted);font-size:12px}
+/* sections */
+section{padding:70px 0}
+.sec-title{font-size:clamp(28px,4vw,38px);margin:0 0 6px}.sec-sub{color:var(--muted);margin:0 0 34px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+.about-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:22px}
+.facts{list-style:none;padding:0;margin:0;display:grid;gap:12px}.facts li{display:flex;gap:12px;align-items:flex-start}.facts span{font-size:20px}
+/* skills */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:var(--bg2);color:var(--text);cursor:pointer;font-weight:600;font-size:14px}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.skill{display:flex;gap:12px;align-items:flex-start;transition:transform .2s,opacity .3s}.skill:hover{transform:translateY(-4px)}
+.skill .ico{font-size:24px;line-height:1}.skill h4{margin:0 0 4px;font-size:16px}.skill p{margin:0;color:var(--muted);font-size:14px}
+.skill.hide{display:none}
+/* timeline */
+.tl-tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px;align-items:center}
+.search{flex:1;min-width:200px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--text);font:inherit}
+.timeline{position:relative;padding-left:28px}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--acc),var(--acc2))}
+.job{position:relative;margin-bottom:16px}
+.job::before{content:"";position:absolute;left:-26px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+.job.current::before{background:var(--acc);box-shadow:0 0 0 5px color-mix(in srgb,var(--acc) 30%,transparent)}
+.job-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;cursor:pointer;background:none;border:0;color:inherit;font:inherit;width:100%;text-align:left;padding:0}
+.job h3{margin:0;font-size:18px}.org{color:var(--acc);font-weight:600}
+.when{color:var(--muted);font-size:14px;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:var(--bg2);border:1px solid var(--line);color:var(--muted);margin-top:6px}
+.job ul{margin:14px 0 0;padding-left:20px;color:var(--muted)}.job li{margin-bottom:4px}
+.job .body{display:none}.job.open .body{display:block}
+.chev{transition:transform .2s;color:var(--muted)}.job.open .chev{transform:rotate(180deg)}
+.job.hide{display:none}
+/* edu */
+.edu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.cert{display:flex;gap:14px;align-items:center}.cert .ico{font-size:30px}
+.cert h4{margin:0}.cert p{margin:2px 0 0;color:var(--muted);font-size:14px}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr;gap:22px;max-width:560px}
+.contact-item{display:flex;align-items:center;gap:12px;padding:12px;border-radius:12px;background:var(--bg2);margin-bottom:10px;flex-wrap:wrap}
+.contact-item a{color:var(--text);text-decoration:none;font-weight:600;word-break:break-all}
+.copy{margin-left:auto;font-size:13px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}
+form label{display:block;font-weight:600;font-size:14px;margin:0 0 6px}
+form input,form textarea{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--text);font:inherit;margin-bottom:14px}
+form textarea{min-height:120px;resize:vertical}
+input:focus,textarea:focus,.search:focus{outline:2px solid var(--acc);outline-offset:1px}
+.err{color:#f87171;font-size:14px;min-height:1.2em;margin:-6px 0 8px}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px;text-align:center}
+#toTop{position:fixed;right:18px;bottom:18px;opacity:0;pointer-events:none;transition:opacity .3s;z-index:40}
+#toTop.show{opacity:1;pointer-events:auto}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:var(--acc);color:#fff;padding:10px 18px;border-radius:10px;opacity:0;transition:.3s;z-index:60;font-weight:600}
+#toast.show{opacity:1;transform:translateX(-50%)}
+#progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--acc),var(--acc2));width:0;z-index:70}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+@media(max-width:860px){
+ .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+ #menuBtn{display:inline-block}
+ .links{position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 20px;display:none}
+ .links.open{display:flex}
+ .hero{padding:50px 0}
+}
+@media print{header,#toTop,.filters,.tl-tools,form,.btns{display:none!important}.job .body{display:block}.reveal{opacity:1;transform:none}body{background:#fff;color:#000}}
+
+/* ===== Visual refresh: aurora + glass + colour accents ===== */
+:root{--bg:#070b1a;--bg2:rgba(255,255,255,.04);--card:rgba(20,28,58,.55);--line:rgba(140,160,255,.18);--acc:#7c5cff;--acc2:#22d3ee;--acc3:#f472b6}
+[data-theme=light]{--bg:#f4f6ff;--bg2:rgba(255,255,255,.6);--card:rgba(255,255,255,.72);--line:rgba(90,100,200,.16);--acc:#6d4aff;--acc2:#0891b2;--acc3:#db2777}
+body{background:var(--bg)}
+body::before,body::after{content:"";position:fixed;z-index:-2;width:60vmax;height:60vmax;border-radius:50%;filter:blur(90px);opacity:.35;pointer-events:none;animation:float 18s ease-in-out infinite alternate}
+body::before{background:radial-gradient(circle,var(--acc),transparent 60%);top:-20vmax;left:-15vmax}
+body::after{background:radial-gradient(circle,var(--acc2),transparent 60%);bottom:-25vmax;right:-20vmax;animation-delay:-9s}
+@keyframes float{to{transform:translate(8vmax,6vmax) scale(1.1)}}
+section[style*="bg2"]{background:transparent!important}
+.grad{background:linear-gradient(90deg,var(--acc),var(--acc3),var(--acc2));background-size:200% auto;-webkit-background-clip:text;background-clip:text;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.sec-title{display:inline-block;background:linear-gradient(90deg,var(--text),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sec-title::after{content:"";display:block;width:60px;height:4px;border-radius:4px;margin-top:8px;background:linear-gradient(90deg,var(--acc),var(--acc3),var(--acc2))}
+.card,.profile-card{background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{border-color:color-mix(in srgb,var(--acc) 55%,transparent);box-shadow:0 14px 40px color-mix(in srgb,var(--acc) 25%,transparent)}
+.profile-card{position:relative}
+.profile-card::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:linear-gradient(135deg,var(--acc),var(--acc3),var(--acc2));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.avatar{background:conic-gradient(from 180deg,var(--acc),var(--acc3),var(--acc2),var(--acc));box-shadow:0 0 0 6px color-mix(in srgb,var(--acc) 18%,transparent),0 12px 34px color-mix(in srgb,var(--acc) 45%,transparent)}
+.stat b{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn.primary{background:linear-gradient(90deg,var(--acc),var(--acc3));box-shadow:0 8px 24px color-mix(in srgb,var(--acc) 40%,transparent)}
+.chip.on{background:linear-gradient(90deg,var(--acc),var(--acc3));border-color:transparent}
+/* colour-coded skill categories */
+.skill{border-top:3px solid var(--c)}
+.skill .ico{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:12px;background:color-mix(in srgb,var(--c) 18%,transparent)}
+.skill[data-c=support]{--c:#7c5cff}.skill[data-c=systems]{--c:#22d3ee}.skill[data-c=network]{--c:#34d399}.skill[data-c=web]{--c:#f472b6}.skill[data-c=soft]{--c:#fbbf24}
+.timeline::before{background:linear-gradient(var(--acc),var(--acc3),var(--acc2))}
+.job::before{border-color:var(--acc3)}.job.current::before{background:var(--acc3)}
+.org{color:var(--acc2)}
+.cert .ico{display:grid;place-items:center;width:56px;height:56px;flex:none;border-radius:16px;background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 25%,transparent),color-mix(in srgb,var(--acc2) 25%,transparent))}
+#progress{background:linear-gradient(90deg,var(--acc),var(--acc3),var(--acc2))}
+header{background:color-mix(in srgb,var(--bg) 70%,transparent)}
+.logo span{color:var(--acc3)}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header><div class="wrap"><nav>
+  <a href="#home" class="logo">Ujjwal<span>.</span></a>
+  <div style="display:flex;gap:8px;align-items:center">
+    <div class="links" id="links">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </div>
+    <button class="iconbtn" id="themeBtn" type="button" aria-label="Toggle light or dark theme">🌙</button>
+    <button class="iconbtn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</nav></div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div>
+    <span class="badge"><span class="dot"></span>Based in Inverell, NSW · Australia</span>
+    <h1>Hi, I'm <span class="grad">Ujjwal Samal</span></h1>
+    <div class="typed" aria-live="polite"><b id="typed"></b><span class="cursor"></span></div>
+    <p class="lead">IT support professional with hands-on experience across service desk, end-user computing, Microsoft 365, identity management and networking. I focus on keeping systems stable, users productive and processes well documented.</p>
+    <div class="btns">
+      <a class="btn primary" href="#contact">✉️ Get in touch</a>
+      <a class="btn ghost" href="#experience">💼 View experience</a>
+      <button class="btn ghost" type="button" id="printBtn">🖨️ Print / Save as PDF</button>
+    </div>
+  </div>
+  <div class="profile-card reveal">
+    <div class="avatar" aria-hidden="true">US</div>
+    <h3 style="margin:0">Ujjwal Samal</h3>
+    <p style="margin:4px 0 0;color:var(--muted)">Technology &amp; Production Support · Bindaree Food Group</p>
+    <div class="stats">
+      <div class="stat"><b data-count="6">0</b><small>IT roles</small></div>
+      <div class="stat"><b data-count="2021" data-plain>0</b><small>In IT since</small></div>
+      <div class="stat"><b data-count="3">0</b><small>Certifications</small></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2 class="sec-title reveal">About me</h2>
+  <p class="sec-sub reveal">A quick look at who I am and how I work.</p>
+  <div class="about-grid">
+    <div class="card reveal">
+      <p style="margin-top:0">I'm a dynamic and innovative IT support professional with a solid grounding in systems and networks. I enjoy collaborating across teams, building strong relationships with users, and turning business needs into practical technology solutions.</p>
+      <p>My background spans enterprise service desks at <b>Macquarie Group</b> and <b>Bunnings</b>, field support, web development, and my current role supporting production and corporate technology at <b>Bindaree Food Group</b>.</p>
+      <p style="margin-bottom:0">I bring strong analytical and troubleshooting skills, clear communication, and a calm, detail-oriented approach when working under pressure.</p>
+    </div>
+    <div class="card reveal">
+      <ul class="facts">
+        <li><span>🎓</span><div><b>Bachelor of Information Technology</b><br><small style="color:var(--muted)">Victoria University Sydney · Major in Computer Network</small></div></li>
+        <li><span>🛠️</span><div><b>Service desk &amp; end-user support</b><br><small style="color:var(--muted)">BMC Helix, ServiceNow, Jira</small></div></li>
+        <li><span>☁️</span><div><b>Microsoft 365 &amp; identity</b><br><small style="color:var(--muted)">Entra ID / Azure AD, Active Directory, SharePoint</small></div></li>
+        <li><span>📍</span><div><b>Location</b><br><small style="color:var(--muted)">Inverell, NSW 2360</small></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="skills" style="background:var(--bg2)"><div class="wrap">
+  <h2 class="sec-title reveal">Skills</h2>
+  <p class="sec-sub reveal">Filter by category.</p>
+  <div class="filters" role="group" aria-label="Skill filters">
+    <button class="chip on" data-f="all" type="button">All</button>
+    <button class="chip" data-f="support" type="button">Support &amp; Service Desk</button>
+    <button class="chip" data-f="systems" type="button">Systems &amp; Cloud</button>
+    <button class="chip" data-f="network" type="button">Networking</button>
+    <button class="chip" data-f="web" type="button">Web</button>
+    <button class="chip" data-f="soft" type="button">Professional</button>
+  </div>
+  <div class="skills" id="skillGrid"></div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2 class="sec-title reveal">Experience</h2>
+  <p class="sec-sub reveal">Click a role to expand the details.</p>
+  <div class="tl-tools">
+    <input class="search" id="jobSearch" type="search" placeholder="Search roles, companies or tools (e.g. Azure, MDM)…" aria-label="Search experience">
+    <button class="chip on" data-j="it" type="button">IT roles</button>
+    <button class="chip" data-j="all" type="button">All roles</button>
+    <button class="chip" id="expandAll" type="button">Expand all</button>
+  </div>
+  <div class="timeline" id="timeline"></div>
+  <p id="noJobs" style="display:none;color:var(--muted)">No roles match your search.</p>
+</div></section>
+
+<section id="education" style="background:var(--bg2)"><div class="wrap">
+  <h2 class="sec-title reveal">Education &amp; Certifications</h2>
+  <p class="sec-sub reveal">Formal study and professional training.</p>
+  <div class="edu-grid">
+    <div class="card cert reveal"><span class="ico">🎓</span><div><h4>Bachelor of Information Technology</h4><p>Victoria University Sydney · Nov 2016 – Jun 2019<br>Major in Computer Network</p></div></div>
+    <div class="card cert reveal"><span class="ico">🏅</span><div><h4>MS-900: Microsoft 365 Fundamentals</h4><p>Microsoft · 2023</p></div></div>
+    <div class="card cert reveal"><span class="ico">💻</span><div><h4>Dell Configuration &amp; Troubleshooting</h4><p>Windows · 2023</p></div></div>
+    <div class="card cert reveal"><span class="ico">🍎</span><div><h4>Apple Device Support Training</h4><p>2023</p></div></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2 class="sec-title reveal">Contact</h2>
+  <p class="sec-sub reveal">Open to opportunities and a chat about IT.</p>
+  <div class="contact-grid">
+    <div class="card reveal">
+      <div class="contact-item"><span>✉️</span><a href="mailto:yujjwalsamal@gmail.com">yujjwalsamal@gmail.com</a><button class="copy" type="button" data-copy="yujjwalsamal@gmail.com">Copy</button></div>
+      <div class="contact-item"><span>📍</span><span>Inverell, NSW 2360, Australia</span></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Ujjwal Samal · Built with HTML, CSS &amp; JavaScript</div></footer>
+<button class="iconbtn" id="toTop" type="button" aria-label="Back to top">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),1800)};
+
+/* theme */
+const root=document.documentElement;
+let theme;try{theme=localStorage.getItem('theme')}catch(e){}
+if(!theme)theme=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+const setTheme=t=>{root.dataset.theme=t;$('#themeBtn').textContent=t==='light'?'🌙':'☀️';try{localStorage.setItem('theme',t)}catch(e){}};
+setTheme(theme);$('#themeBtn').addEventListener('click',()=>setTheme(root.dataset.theme==='light'?'dark':'light'));
+
+/* mobile menu */
+const links=$('#links'),mb=$('#menuBtn');
+mb.addEventListener('click',()=>{const o=links.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'✕':'☰'});
+$$('#links a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');mb.textContent='☰';mb.setAttribute('aria-expanded',false)}));
+
+/* typing */
+const roles=['IT Support Engineer','Service Desk Specialist','Microsoft 365 & Azure AD','Network & Systems Support','Web Developer'];
+let ri=0,ci=0,del=false;const el=$('#typed');
+(function type(){const w=roles[ri];el.textContent=w.slice(0,ci);
+ if(!del&&ci<w.length){ci++;setTimeout(type,70)}else if(!del){del=true;setTimeout(type,1500)}
+ else if(ci>0){ci--;setTimeout(type,35)}else{del=false;ri=(ri+1)%roles.length;setTimeout(type,300)}})();
+
+/* skills */
+const skills=[
+['support','🎫','Ticketing systems','BMC Helix (Smart IT), ServiceNow, Jira'],
+['support','🖥️','Hardware & software setup','Desktops, laptops, thin clients, printers, scanners, routers'],
+['support','🎧','Remote support','Phone, Microsoft Teams, Zoom and TeamViewer'],
+['support','📱','Mobile device management','Enrolling Android and Apple devices (Workspace ONE)'],
+['support','🍎','macOS troubleshooting','Monterey / Ventura, Terminal'],
+['support','🚀','Imaging & deployment','Reimaging devices and deploying apps through SCCM'],
+['systems','☁️','Microsoft 365','Office apps, Outlook, SharePoint, Teams'],
+['systems','🔐','Identity & access','Active Directory DS, Group Policy, Azure AD, SailPoint'],
+['systems','🗄️','Windows Server','Windows Server 2012 & 2016, ADDS'],
+['systems','🧩','Virtualisation','VMware, Azure Virtual Desktop'],
+['systems','⌨️','Scripting & CLI','Command Prompt, PowerShell, macOS Terminal'],
+['network','🌐','Network services','DHCP, DNS'],
+['network','🔌','Cisco routers & switches','Networking technologies (degree major)'],
+['network','📶','Wi-Fi assessment','Signal-strength testing and reporting'],
+['web','💻','Front-end development','HTML5, CSS, JavaScript, PHP'],
+['web','🎨','Design','Logos and promotional posters in Photoshop'],
+['soft','🧯','Incident management','Diagnosis, troubleshooting, escalation to staff and vendors'],
+['soft','📝','Documentation','Procedures, configurations, solutions and FAQs'],
+['soft','🤝','Customer service','Proactive updates and clear communication'],
+['soft','⚖️','Prioritisation','Managing competing tasks under pressure']];
+$('#skillGrid').innerHTML=skills.map(s=>`<div class="card skill" data-c="${s[0]}"><span class="ico">${s[1]}</span><div><h4>${s[2]}</h4><p>${s[3]}</p></div></div>`).join('');
+$$('[data-f]').forEach(b=>b.addEventListener('click',()=>{$$('[data-f]').forEach(x=>x.classList.toggle('on',x===b));
+ $$('.skill').forEach(s=>s.classList.toggle('hide',b.dataset.f!=='all'&&s.dataset.c!==b.dataset.f))}));
+
+/* experience */
+const jobs=[
+{it:1,cur:1,t:'Jr Technology and Production Support Analyst',o:'Bindaree Food Group',ty:'Full time',w:'Aug 2024 – Present',p:['Provide technical support for internal production systems and software applications.','Support daily technology operations across production and corporate teams.','Assist with system diagnostics, issue resolution and user training for internal tools.','Work with business units to document and improve technology processes and workflows.','Maintain records and logs of IT service requests and resolutions in the helpdesk system.']},
+{it:1,t:'IT Support Technician',o:'Real Grace Services',ty:'Casual',w:'Nov 2023 – Jun 2024',p:['Responded to support requests by phone, remotely and in person.','Monitored ticket queues and updated log notes.','Installed, moved, transferred and surrendered desktops, laptops, thin clients, printers and scanners.','Reimaged client computers and deployed apps through SCCM.','Assisted remote engineers via TeamViewer.','Troubleshot hardware, OS, Office suite and browser issues; first-level support for printers, scanners and MFDs.','Pre-checked docking stations, power cables and HDMI connections at client workplaces.','Tested and reported Wi-Fi signal strength across client offices.']},
+{it:1,t:'IT Support Engineer',o:'Macquarie Group Limited',ty:'Contractor · Green Light Worldwide',w:'Mar 2023 – Oct 2023',p:['Evaluated and deployed hardware, software and other technologies to meet business needs.','Responded to calls and emails from users with guidance and assistance.','Supported applications such as Outlook, Slack, MS Office and IntelliJ plugins, onsite and remotely.','Created and updated tickets in Jira and Helix (Smart IT).','Enrolled Android and Apple devices with MDM (Workspace ONE).','Set up new starters: accounts, computers, software, workstations and IT induction.','Developed and maintained system design, security measures and data backup procedures.','Used SailPoint and Azure AD to create or change user passwords.','Assisted with implementing new systems and changes to existing ones.','Configured Macquarie Virtual Desktop (MVD) through Azure Virtual Desktop for external contractors.','Created bulk asset records for MacBook and Dell devices.','Reported weekly to the manager on starters, leavers and business queries.']},
+{it:1,t:'IT Support Helpdesk',o:'Bunnings Pty Ltd',ty:'Contractor · Milestone IT',w:'Jan 2023 – Mar 2023',p:['Provided first-line support for end-user computing, meeting room AV and other IT requirements.','Actioned requests via the ticketing system, in person and by phone.','Prioritised and scheduled problems, escalating to experienced technicians when required.','Set up new starters: accounts, computers, software, workstations and IT induction.','Set up and supported peripherals: monitors, docking stations, keyboard/mouse sets and iPhones.','Imaged new laptops and replaced existing laptops as needed.']},
+{it:1,t:'Web Developer',o:'Zenith Services Pty Ltd',ty:'Part time',w:'Aug 2021 – Jan 2023',p:['Maintained company websites with promotional events and offers.','Created logos and promotional posters in Photoshop.','Built websites using HTML5, CSS, PHP and JavaScript.','Supported all users with IT and kept Office 365 apps working.','Used VMware to roll out new apps for staff.','Used Windows Server 2016 for ADDS.']},
+{it:0,t:'Cafe Supervisor',o:'Compass Group',ty:'Part time',w:'Jul 2020 – Jul 2021',p:['Created rosters for the team.','Managed stocktake and ordering.','Served customers, made coffee and priced products.']},
+{it:0,t:'Team Member',o:'Woolworths Group',ty:'Part time',w:'Mar 2020 – Dec 2022',p:['Worked as an all-rounder: customer service, deli, online order pick-up and produce.','Served customers at the checkout.']},
+{it:0,t:'Barista',o:'Delaware North',ty:'Casual',w:'Oct 2018 – Feb 2020',p:['Made coffee and handled cash.','Completed stocktakes and reported to the manager.','Set up tables and served customers.']}];
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$('#timeline').innerHTML=jobs.map((j,i)=>`<article class="card job${j.cur?' current open':''}" data-it="${j.it}" data-text="${esc((j.t+' '+j.o+' '+j.ty+' '+j.p.join(' ')).toLowerCase())}">
+<button class="job-head" type="button" aria-expanded="${j.cur?'true':'false'}" aria-controls="jb${i}"><div><h3>${esc(j.t)}</h3><div class="org">${esc(j.o)}</div><span class="tag">${esc(j.ty)}</span>${j.cur?' <span class="tag" style="color:#22c55e">● Current</span>':''}</div><div class="when">${j.w} <span class="chev">▾</span></div></button>
+<div class="body" id="jb${i}"><ul>${j.p.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></article>`).join('');
+$$('.job-head').forEach(h=>h.addEventListener('click',()=>{const j=h.parentElement;const o=j.classList.toggle('open');h.setAttribute('aria-expanded',o)}));
+let mode='it';
+const filterJobs=()=>{const q=$('#jobSearch').value.trim().toLowerCase();let n=0;
+ $$('.job').forEach(j=>{const ok=(mode==='all'||j.dataset.it==='1')&&(!q||j.dataset.text.includes(q));j.classList.toggle('hide',!ok);if(ok)n++});
+ $('#noJobs').style.display=n?'none':'block'};
+$('#jobSearch').addEventListener('input',filterJobs);
+$$('[data-j]').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.j;$$('[data-j]').forEach(x=>x.classList.toggle('on',x===b));filterJobs()}));
+$('#expandAll').addEventListener('click',e=>{const open=e.target.textContent==='Expand all';
+ $$('.job').forEach(j=>{j.classList.toggle('open',open);j.querySelector('.job-head').setAttribute('aria-expanded',open)});e.target.textContent=open?'Collapse all':'Expand all'});
+filterJobs();
+
+/* copy */
+$$('.copy').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);toast('Copied!')}catch(e){toast('Copy not available')}}));
+
+/* print */
+$('#printBtn').addEventListener('click',()=>window.print());
+
+/* scroll: progress, active nav, back to top */
+const secs=$$('main section[id]');
+const onScroll=()=>{const h=document.documentElement;const p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);$('#progress').style.width=(p*100)+'%';
+ $('#toTop').classList.toggle('show',h.scrollTop>500);
+ let cur='';secs.forEach(s=>{if(s.getBoundingClientRect().top<120)cur=s.id});
+ $$('#links a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur))};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+$('#toTop').addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+
+/* reveal + counters */
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.12});
+$$('.reveal').forEach(r=>io.observe(r));
+$$('[data-count]').forEach(c=>{const end=+c.dataset.count;if(c.hasAttribute('data-plain')){c.textContent=end;return}
+ let v=0;const step=()=>{v++;c.textContent=v;if(v<end)setTimeout(step,120)};setTimeout(step,400)});
+$('#yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
